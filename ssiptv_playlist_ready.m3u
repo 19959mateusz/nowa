@@ -1,7 +1,5 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="4funkids" tvg-name="4FUN KIDS" tvg-language="PL" group-title="Kids",4FUN KIDS
+... lines up to line 563 ...
+#EXTINF:-1,PL | 4FUN KIDS
 http://d67.euvip.xyz:8080/play/live.php?mac=00:1A:79:10:E2:6D&stream=8337&extension=ts
-#EXTINF:-1 tvg-id="powertv" tvg-name="POWER TV" tvg-language="PL" group-title="Entertainment",POWER TV
-#EXTVLCOPT:playlist-context=0
-#EXTVLCOPT:playlist-options=1
-
+... remaining lines ...
